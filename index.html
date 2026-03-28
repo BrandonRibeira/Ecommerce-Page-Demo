@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header-container">
+        <div class="site-header">
+            <h1 class="site-title">
+                <span class="author">Brandon Ribeira</span>
+                <span class="divider">|</span>
+                <span class="project">Search Results Demo</span>
+            </h1>
+            <nav>
+                <ul>
+                    <li><a href="demo2.html">Product Page Demo</a></li>
+                </ul>
+            </nav>
+            <p>
+                This UI demo displays product cards like those used on e-commerce sites.
+                Each card includes an image, product name, price, and star rating.
+            </p>
+        </div>
+        <div class="shop-header">
+            <div class="shop-inner">
+                <div class="shop-logo">🛒 DemoShop</div>
+                <input type="text" placeholder="Search products..."/>
+                <a class="cart" href="#">Cart (#)</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <aside class="filters">
+            <h2>Filters</h2>
+            <form>
+                <fieldset class="price-filter">
+                    <legend>Price Range</legend>
+                    <label>
+                        Minimum Price
+                        <input type="number" id="min-price" min="0" max="250" value="25">
+                    </label>
+                    <label>
+                        Maximum Price
+                        <input type="number" id="max-price" min="0" max="250" value="75">
+                    </label>
+                </fieldset>
+                <fieldset class="star-rating">
+                    <legend>Minimum Review Rating</legend>
+                    <label><input type="radio" name="stars" value="5">★★★★★</label>
+                    <label><input type="radio" name="stars" value="4">★★★★☆</label>
+                    <label><input type="radio" name="stars" value="3">★★★☆☆</label>
+                    <label><input type="radio" name="stars" value="2">★★☆☆☆</label>
+                    <label><input type="radio" name="stars" value="1">★☆☆☆☆</label>
+                </fieldset>
+            </form>
+        </aside>
+
+        <div class="product-gallery">
+            <section class="product-card">
+                <div class="image-container"><img src="images/headphone-color-icon.svg" alt="Product Card Demo 1"></div>
+                <h3>Product Name</h3>
+                <p>$25.00</p>
+                <p>★★★☆☆</p>
+            </section>
+
+            <section class="product-card">
+                <div class="image-container"><img src="images/headphone-color-icon.svg" alt="Product Card Demo 2"></div>
+                <h3>Product Name</h3>
+                <p>$29.99</p>
+                <p>★★★★☆</p>
+            </section>
+
+            <section class="product-card">
+                <div class="image-container"><img src="images/headphone-color-icon.svg" alt="Product Card Demo 3"></div>
+                <h3>Product Name</h3>
+                <p>$49.99</p>
+                <p>★★★★☆</p>
+            </section>
+
+            <section class="product-card">
+                <div class="image-container"><img src="images/headphone-color-icon.svg" alt="Product Card Demo 4"></div>
+                <h3>Product Name</h3>
+                <p>$69.99</p>
+                <p>★★★★☆</p>
+            </section>
+        </div>
+
+    </main>
+     <footer class="site-footer">
+        <p>© 2026 Brandon Ribeira</p>
+        <ul class="footer-links">
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Privacy</a></li>
+        </ul>
+    </footer>
+</body>
+</html>
